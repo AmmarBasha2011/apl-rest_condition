@@ -1,0 +1,20 @@
+{
+  "name": "rest_condition",
+  "package": "rest_condition",
+  "version": "1.0.0",
+  "title": "مكتبة rest_condition — مكتبة rest_condition للغة APL للغة APL",
+  "description": "مكتبة rest_condition للغة APL. كلمات عربية للغة APL تلف حزمة rest_condition.",
+  "entry": "rest_condition_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rest_condition"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rest_condition"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rest_condition"
+}
