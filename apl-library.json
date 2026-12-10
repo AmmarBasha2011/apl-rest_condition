@@ -3,7 +3,7 @@
  "package": "rest_condition",
  "version": "1.0.0",
  "title": "مكتبة rest_condition للغة APL",
- "description": "مكتبة rest_condition للغة APL. كلمات عربية للغة APL تلف حزمة rest_condition.",
+ "description": "شروط صلاحيات مركّبة في Django REST بأسماء عربية: المنطق والتجميع.",
  "entry": "rest_condition_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
